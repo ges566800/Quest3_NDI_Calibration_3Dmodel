@@ -54,7 +54,3 @@ git clone <repo-url>
 ```
 
 If you already cloned without LFS, run `git lfs pull` to fetch the actual file contents.
-
-## License
-
-Add a license file if you plan to open-source this project.
